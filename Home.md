@@ -1,5 +1,4 @@
-Welcome to the keep-network wiki!
-***
+
 ## KEEP是用来做什么的？
 首先Keep Network提供了一个隐私层的方案，利用链下的容器存放隐私数据，比如用户的私钥。而这里的容器主要是指KEEP自己的智能合约。
 最终目的是为去中心化金融抵御审查，首先是为Defi服务的，属于热门的DeFi项目。
