@@ -1,6 +1,13 @@
+  * [KEEP是用来做什么的](#KEEP是用来做什么的)
+  * [KEEP是原生的基础网络吗](#KEEP是原生的基础网络吗)
+  * [KEEP与tBTC的关系](#KEEP与tBTC的关系)
+  * [什么是Keep网络](#什么是Keep网络)
+  * [什么是t-ECDSA节点](#什么是t-ECDSA节点)
+  * [什么是Beacon节点](#什么是Beacon节点)
+
 ## KEEP是用来做什么的？
 首先Keep Network提供了一个隐私层的方案，利用链下的容器存放隐私数据，比如用户的私钥，而这里的容器主要是指KEEP自己的智能合约。KEEP的最终目的是为去中心化金融抵御审查，是为defi服务的，属于热门的deFi项目；其次Keep可以保护投资者的隐私。就像图中所说"Keep会存储您的数据并保护其不受审查，因此您存储的资产始终归您所有"。可以说KEEP网络的功能就是保护用户的隐私性，这种最重要的用户需求就是KEEP这个项目的价值基石。
-<div align=center><img width="450" height="200" src="https://github.com/aquariusluo/keep-network/blob/master/keep-snapshot-1.png"/></div>
+<div align=center><img width="550" height="300" src="https://github.com/aquariusluo/keep-network/blob/master/keep-snapshot-1.png"/></div>
 
 ---
 ## KEEP是原生的基础网络吗？
@@ -16,7 +23,7 @@ Keep团队发起的tBTC，是一种去中心化、非信任和保险托管系统
 
 <div align=center><img width="400" height="200" src="https://github.com/aquariusluo/keep-network/blob/master/keep-snapshot-2.png"/></div>
 
-### Keep Network
+### 什么是Keep网络
 tBTC是Keep Network的一个应用，Ben Longstaff 给出了非常棒的描述:  
 “Keep Network意在成为隐私的缺省解决方案，用于在链下安全地存放小而敏感的数据包，为了达到这个目的，需要极大地扩展智能合约的功能和主流的区块链技术。”  
 Keep Network是一个隐私解决方案，保管着分布式的少量数据，比如一个私钥，同时支持垮链互操作性。Keep本着是一些智能合约，允许其他的智能合约与之安全地交互私有数据。这些智能合约在ECDSA上被创建，这种算法已经被大量顶尖的区块链支持，用于分布式组织进行门线签名。
@@ -24,7 +31,7 @@ Keep Network是一个隐私解决方案，保管着分布式的少量数据，�
 _Keep Network是Messari的参与方之一。_
 
 ***
-### t-ECDSA 节点
+### 什么是t-ECDSA节点
 T-ECDSA通过多个签名者分别持有私钥的一部分进行签名，使得交易更加安全。这种分布式签名使用sMPC技术完成计算，它分享私钥而又不暴露私钥。因为签名是分离的，要尔一个参与者的门槛数量，以使用他们的的部分私钥一起创建一个签名。  
 通常来讲，它是这样工作的：  
 一个以太坊智能合约请求KEEP网络开启一个新的t-ECDSA节点群，这个群是从sMPC集群中随机选出一组签名者组成，这个sMPC集群是一个大的签名节点网络。这些签名者使用t-ECDSA来生成一个密钥进行签名。签名者们能对包括交易在内的任何事件进行签名。以太坊智能合约可以请求这个节点群对基于ECDSA的链交易进行签名，比特币就是其中之一。  
@@ -32,7 +39,7 @@ T-ECDSA通过多个签名者分别持有私钥的一部分进行签名，使得�
 
 ***
 
-### Random Beacon节点
+### 什么是Beacon节点
 Random Beacon是KEEP网络的另一部分：一种分布式随机选择工具，以加密学安全分布式地从后选池中选出部分签名者。它使用的是一种BLS门线技术，不会被篡改。这是一种可信任的随机过程和非信任的组织选择。直到Random Beacon选出签名者为止，没人知道谁将会是签名者，包括签名都自己。从而保证了签名者不能串通盗取资金或者攻击网络，这也是为什么真正的随机性对于Beacon网络如此重要。
 
 ***
