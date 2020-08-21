@@ -1,1 +1,1 @@
-Wellcome to Keep-Network supported by Staking-Power Team.
+Welcome to Keep-Network supported by Staking-Power Team.
